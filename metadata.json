@@ -1,0 +1,6 @@
+{
+  "name": "Business Tycoon",
+  "description": "An interactive full-stack business management simulator with a retro Python console and real-time dashboard analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
